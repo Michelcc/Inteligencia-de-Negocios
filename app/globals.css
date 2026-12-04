@@ -1,0 +1,112 @@
+:root {
+  --azul: #134a76;
+  --tinta: #17324c;
+  --suave: #5c7388;
+  --linea: #d5e0ea;
+  --fondo: #e7eef5;
+  --turquesa: #0e8e96;
+  --naranja: #c47b12;
+  --rojo: #b94b4b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  color: var(--tinta);
+  background: var(--fondo);
+}
+button, select, input { font: inherit; }
+header.top {
+  background: linear-gradient(115deg, #0e2c4a, #134a76 58%, #0e8e96);
+  color: white;
+  padding: 28px 32px 22px;
+}
+header.top h1 { margin: 0 0 6px; font-size: 30px; }
+header.top p { margin: 0; max-width: 760px; color: #d7e7f5; line-height: 1.45; }
+.aviso {
+  display: inline-block;
+  margin-top: 14px;
+  border: 1px solid rgba(255,255,255,.28);
+  background: rgba(255,255,255,.12);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.panel, .chat, .filtros, .kpis, .historia {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(19, 74, 118, .06);
+}
+.filtros { display: flex; flex-wrap: wrap; gap: 10px; padding: 12px; align-items: end; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--suave); font-weight: 700; }
+select, .chat input {
+  height: 38px;
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  padding: 0 10px;
+  background: white;
+  color: var(--tinta);
+}
+.kpis { margin-top: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 12px; }
+.kpi { background: #f6fafc; border-radius: 12px; padding: 12px; min-height: 96px; }
+.kpi b { display: block; font-size: 22px; }
+.kpi span { display: block; margin-top: 4px; color: var(--suave); font-size: 12px; }
+.historia { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.historia article { padding: 14px 16px 16px; }
+.historia article + article { border-left: 1px solid var(--linea); }
+.historia h2 { margin: 0 0 8px; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+.historia p { margin: 0; line-height: 1.45; font-size: 14px; }
+.graficos { margin-top: 12px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 12px; }
+.panel { padding: 14px; }
+.panel h3 { margin: 0 0 4px; font-size: 16px; }
+.panel .sub { margin: 0 0 8px; color: var(--suave); font-size: 12px; }
+svg { width: 100%; height: auto; display: block; }
+.tabla { margin-top: 12px; overflow: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--linea); white-space: nowrap; }
+th { color: var(--suave); font-size: 12px; }
+.tag { border-radius: 999px; padding: 2px 8px; font-weight: 700; font-size: 12px; }
+.Alto { background: #fde8e8; color: #9d3030; }
+.Medio { background: #fff3de; color: #8a5a10; }
+.Bajo { background: #e5f6f6; color: #0c6e74; }
+.chat {
+  position: sticky;
+  top: 16px;
+  height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.chat header { padding: 16px 16px 8px; }
+.chat header h2 { margin: 0; font-size: 18px; color: var(--azul); }
+.chat header p { margin: 6px 0 0; color: var(--suave); font-size: 13px; line-height: 1.4; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 16px; }
+.chips button, .enviar {
+  border: 0;
+  background: #e7f4f5;
+  color: #0c6670;
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.mensajes { flex: 1; overflow: auto; padding: 8px 16px; display: flex; flex-direction: column; gap: 8px; }
+.burbuja { border-radius: 12px; padding: 10px 12px; line-height: 1.45; font-size: 14px; }
+.burbuja.usuario { background: var(--azul); color: white; align-self: flex-end; max-width: 90%; }
+.burbuja.asistente { background: #f4f8fb; align-self: flex-start; }
+.composer { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--linea); }
+.composer input { flex: 1; }
+.enviar { background: var(--azul); color: white; border-radius: 8px; height: 38px; }
+.estado { padding: 24px; color: var(--suave); }
+@media (max-width: 980px) {
+  .layout, .historia, .graficos, .kpis { grid-template-columns: 1fr; }
+  .historia article + article { border-left: 0; border-top: 1px solid var(--linea); }
+  .chat { position: static; height: 640px; }
+}
