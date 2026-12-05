@@ -1,0 +1,321 @@
+comprobante,cliente_id,proyecto_id,tipo_servicio,importe,saldo_al_corte,probabilidad_mora,nivel_riesgo,mora_observada,conjunto,accion
+F-DEMO-0020,CLI-20,PRY-12,Software,21715.22,0,0.98,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0125,CLI-20,PRY-12,Software,9131.99,9131.99,0.9685,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0283,CLI-30,PRY-05,Software,12272.57,12272.57,0.9609,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0006,CLI-30,PRY-05,Software,11675.54,0,0.959,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0063,CLI-30,PRY-05,Software,9641.83,0,0.9517,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0301,CLI-20,PRY-12,Software,10082.67,0,0.9485,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0082,CLI-30,PRY-05,Software,15511.5,0,0.9468,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0149,CLI-29,PRY-09,Software,24000,0,0.9418,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0242,CLI-30,PRY-05,Software,13720.36,0,0.9387,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0239,CLI-30,PRY-05,Software,6327.34,0,0.9371,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0100,CLI-30,PRY-05,Software,6206.9,0,0.9365,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0178,CLI-20,PRY-12,Software,14316.07,14316.07,0.9355,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0003,CLI-20,PRY-12,Software,11530.88,0,0.9198,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0262,CLI-30,PRY-05,Software,9575.12,0,0.9153,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0319,CLI-29,PRY-09,Software,11616.83,0,0.9119,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0315,CLI-29,PRY-09,Software,4372.74,0,0.9107,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0056,CLI-07,PRY-06,Software,24000,0,0.909,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0318,CLI-30,PRY-05,Software,1382.8,0,0.9077,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0320,CLI-30,PRY-05,Software,8341.74,0,0.9069,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0293,CLI-20,PRY-12,Software,1987.6,0,0.9031,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0138,CLI-07,PRY-06,Software,8845.36,8845.36,0.9017,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0025,CLI-30,PRY-05,Software,7596.99,0,0.9015,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0268,CLI-20,PRY-12,Software,1586.11,0,0.9001,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0197,CLI-30,PRY-05,Software,5704.5,5704.5,0.8864,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0309,CLI-30,PRY-05,Software,5700.23,5700.23,0.8864,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0216,CLI-29,PRY-09,Software,1100.61,0,0.8856,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0162,CLI-20,PRY-12,Software,6512.66,0,0.8827,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0204,CLI-20,PRY-12,Software,5678.55,5678.55,0.8752,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0227,CLI-27,PRY-17,Software,15009.65,0,0.8745,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0288,CLI-29,PRY-09,Software,6905.32,0,0.8744,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0176,CLI-20,PRY-12,Software,5594.67,0,0.8744,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0261,CLI-20,PRY-12,Software,5496.24,0,0.8735,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0257,CLI-20,PRY-12,Software,12521.95,0,0.8731,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0191,CLI-20,PRY-12,Software,5321.46,0,0.8719,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0052,CLI-20,PRY-12,Software,4749.51,0,0.8664,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0010,CLI-20,PRY-12,Software,4116.51,0,0.8601,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0281,CLI-05,PRY-14,Software,24000,24000,0.8586,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0187,CLI-20,PRY-12,Software,2574.93,0,0.8438,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0214,CLI-29,PRY-09,Software,3704.35,0,0.8417,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0051,CLI-29,PRY-09,Software,10570.28,0,0.8395,Alto,0,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0098,CLI-29,PRY-09,Software,10476.46,0,0.8384,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0300,CLI-27,PRY-17,Software,10352.83,0,0.8248,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0065,CLI-07,PRY-06,Software,6818.53,0,0.8101,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0039,CLI-30,PRY-05,Software,5496.24,0,0.8089,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0110,CLI-20,PRY-12,Software,6220.5,0,0.802,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0156,CLI-05,PRY-14,Software,11905.73,0,0.7991,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0077,CLI-30,PRY-05,Software,4251.37,0,0.7922,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0218,CLI-30,PRY-05,Software,3927.21,0,0.7877,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0139,CLI-05,PRY-14,Software,11068.67,0,0.7876,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0136,CLI-18,PRY-20,Software,10349.04,0,0.7823,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0131,CLI-05,PRY-14,Software,10685.8,0,0.7822,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0096,CLI-29,PRY-09,Software,5749.82,0,0.7771,Alto,0,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0026,CLI-05,PRY-14,Software,10308.86,10308.86,0.7767,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0222,CLI-30,PRY-05,Software,3064.23,0,0.7753,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0115,CLI-05,PRY-14,Software,15645.1,0,0.7505,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0198,CLI-07,PRY-06,Software,9723.65,0,0.7504,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0184,CLI-29,PRY-09,Software,3764.63,0,0.7469,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0252,CLI-07,PRY-06,Software,9306.1,0,0.7438,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0001,CLI-15,PRY-03,Software,7168.53,0,0.7361,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0118,CLI-29,PRY-09,Software,3080.8,0,0.7358,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0163,CLI-07,PRY-06,Software,8629.88,0,0.7328,Alto,1,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0119,CLI-01,PRY-01,Consultoría,9943.74,0,0.7291,Alto,0,prueba,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0231,CLI-15,PRY-03,Software,6692.29,0,0.7282,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0181,CLI-05,PRY-14,Software,14237.63,0,0.7277,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0092,CLI-07,PRY-06,Software,8155.94,0,0.7249,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0310,CLI-06,PRY-10,Consultoría,4137,4137,0.7139,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0217,CLI-18,PRY-20,Software,19998.66,0,0.7113,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0060,CLI-15,PRY-03,Software,5569.36,0,0.7091,Alto,1,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0054,CLI-06,PRY-10,Consultoría,3807.77,0,0.7082,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0071,CLI-05,PRY-14,Software,12855.05,0,0.704,Alto,0,entrenamiento,"Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+F-DEMO-0291,CLI-05,PRY-14,Software,5366.32,0,0.6966,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0038,CLI-05,PRY-14,Software,5305.22,0,0.6955,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0177,CLI-15,PRY-03,Software,4477.61,0,0.6898,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0153,CLI-15,PRY-03,Software,4358.05,4358.05,0.6877,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0028,CLI-27,PRY-17,Software,8310.12,0,0.6864,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0220,CLI-15,PRY-03,Software,11220.4,0,0.684,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0072,CLI-07,PRY-06,Software,5699.91,0,0.6819,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0245,CLI-05,PRY-14,Software,11197.5,0,0.6742,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0084,CLI-07,PRY-06,Software,4996.6,0,0.6689,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0284,CLI-18,PRY-20,Software,3316.23,3316.23,0.6654,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0286,CLI-15,PRY-03,Software,3101.16,0,0.6645,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0307,CLI-05,PRY-14,Software,10654.58,0,0.6641,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0124,CLI-05,PRY-14,Software,10593.01,0,0.6629,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0299,CLI-15,PRY-03,Software,9844.15,0,0.6584,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0085,CLI-07,PRY-06,Software,4331.46,0,0.6564,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0171,CLI-07,PRY-06,Software,4264.56,0,0.6551,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0073,CLI-19,PRY-16,Consultoría,13894.53,13894.53,0.6508,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0175,CLI-01,PRY-01,Consultoría,5416.6,0,0.6478,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0179,CLI-15,PRY-03,Software,2021.68,0,0.644,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0012,CLI-18,PRY-20,Software,16301.32,16301.32,0.6436,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0041,CLI-27,PRY-17,Software,13003.13,0,0.6419,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0023,CLI-01,PRY-01,Consultoría,5068.54,0,0.6411,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0221,CLI-19,PRY-16,Consultoría,6245.84,6245.84,0.6396,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0107,CLI-07,PRY-06,Software,10264.94,0,0.6346,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0126,CLI-29,PRY-09,Software,4191.06,0,0.628,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0117,CLI-18,PRY-20,Software,7870.75,0,0.6168,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0075,CLI-18,PRY-20,Software,7749.68,7749.68,0.6144,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0212,CLI-01,PRY-01,Consultoría,2901.51,0,0.5982,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0055,CLI-05,PRY-14,Software,6931.42,0,0.591,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0230,CLI-05,PRY-14,Software,6777.26,0,0.5879,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0167,CLI-15,PRY-03,Software,5929.83,5929.83,0.581,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0210,CLI-18,PRY-20,Software,5939.32,0,0.5778,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0132,CLI-21,PRY-08,Software,18615.89,0,0.5742,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0002,CLI-06,PRY-10,Consultoría,3613.5,0,0.5685,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0046,CLI-27,PRY-17,Software,2078.16,0,0.5644,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0022,CLI-15,PRY-03,Software,5110.99,5110.99,0.5642,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0034,CLI-27,PRY-17,Software,9129.64,0,0.5641,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0188,CLI-18,PRY-20,Software,5106.95,0,0.5606,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0170,CLI-27,PRY-17,Software,8860.54,0,0.5586,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0011,CLI-18,PRY-20,Software,4941.91,0,0.5572,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0160,CLI-07,PRY-06,Software,6308.28,0,0.5546,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0276,CLI-06,PRY-10,Consultoría,2881.75,2881.75,0.5534,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0158,CLI-06,PRY-10,Consultoría,2781.65,0,0.5513,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0172,CLI-19,PRY-16,Consultoría,1751.28,1751.28,0.5487,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0155,CLI-06,PRY-10,Consultoría,2629.48,0,0.5481,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0048,CLI-06,PRY-10,Consultoría,2454.67,0,0.5445,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0035,CLI-07,PRY-06,Software,5448.11,0,0.5367,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0249,CLI-18,PRY-20,Software,10982.21,0,0.5358,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0236,CLI-27,PRY-17,Software,7374.56,0,0.5276,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0305,CLI-06,PRY-10,Consultoría,8702.56,0,0.5274,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0150,CLI-27,PRY-17,Software,7331.22,0,0.5266,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0005,CLI-04,PRY-18,Software,10688.06,0,0.5096,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0202,CLI-12,PRY-15,Software,13854.56,0,0.5028,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0240,CLI-01,PRY-01,Consultoría,4976.43,4976.43,0.4945,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0127,CLI-01,PRY-01,Consultoría,4656.56,0,0.4878,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0226,CLI-27,PRY-17,Software,5180.86,5180.86,0.4815,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0196,CLI-18,PRY-20,Software,7870.98,0,0.4705,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0037,CLI-08,PRY-02,Software,12975.1,12975.1,0.4689,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0263,CLI-12,PRY-15,Software,5131.05,0,0.468,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0024,CLI-04,PRY-18,Software,8693.47,0,0.4677,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0076,CLI-08,PRY-02,Software,12768.75,0,0.4646,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0207,CLI-27,PRY-17,Software,4326.76,0,0.4636,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0296,CLI-27,PRY-17,Software,4286.72,0,0.4627,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0061,CLI-06,PRY-10,Consultoría,5599.18,0,0.4622,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0109,CLI-04,PRY-18,Software,8419.63,0,0.462,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0260,CLI-08,PRY-02,Software,5564.69,5564.69,0.4617,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0112,CLI-15,PRY-03,Software,7143.95,0,0.4588,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0168,CLI-06,PRY-10,Consultoría,5255.58,0,0.455,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0219,CLI-19,PRY-16,Consultoría,4304.84,0,0.4541,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0030,CLI-19,PRY-16,Consultoría,11359.86,11359.86,0.4539,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0045,CLI-06,PRY-10,Consultoría,5107.25,5107.25,0.452,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0083,CLI-06,PRY-10,Consultoría,5103.31,0,0.4519,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0238,CLI-01,PRY-01,Consultoría,2850.35,0,0.45,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0250,CLI-06,PRY-10,Consultoría,4897.63,0,0.4476,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0032,CLI-27,PRY-17,Software,3428.39,0,0.4448,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0017,CLI-19,PRY-16,Consultoría,3846.15,0,0.4446,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0274,CLI-19,PRY-16,Consultoría,3843.79,0,0.4445,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0280,CLI-19,PRY-16,Consultoría,3800.25,0,0.4436,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0205,CLI-27,PRY-17,Software,3344.13,0,0.4431,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0152,CLI-19,PRY-16,Consultoría,10520.8,10520.8,0.4365,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0029,CLI-08,PRY-02,Software,4295.9,4295.9,0.4353,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0190,CLI-18,PRY-20,Software,6029.61,6029.61,0.4321,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0090,CLI-01,PRY-01,Consultoría,1918.78,0,0.4307,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0120,CLI-04,PRY-18,Software,21037.52,0,0.4305,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0081,CLI-01,PRY-01,Consultoría,1740.01,0,0.427,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0312,CLI-06,PRY-10,Consultoría,3782.1,0,0.4245,Medio,0,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0228,CLI-19,PRY-16,Consultoría,9908.22,9908.22,0.4239,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0199,CLI-19,PRY-16,Consultoría,9870.41,0,0.4231,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0080,CLI-08,PRY-02,Software,3643.23,0,0.4219,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0103,CLI-19,PRY-16,Consultoría,9105.03,0,0.4074,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0087,CLI-12,PRY-15,Software,9235.29,0,0.4068,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0058,CLI-21,PRY-08,Software,10578.09,0,0.4068,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0004,CLI-12,PRY-15,Software,9219.21,0,0.4065,Medio,1,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0116,CLI-19,PRY-16,Consultoría,1988.56,1988.56,0.4064,Medio,1,prueba,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0308,CLI-27,PRY-17,Software,1252.69,0,0.4002,Medio,0,entrenamiento,Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago.
+F-DEMO-0074,CLI-27,PRY-17,Software,8116.88,0,0.3961,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0128,CLI-05,PRY-14,Software,4548.97,0,0.395,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0070,CLI-05,PRY-14,Software,4250.3,0,0.389,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0225,CLI-18,PRY-20,Software,10934.24,0,0.3882,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0266,CLI-19,PRY-16,Consultoría,8090.91,0,0.387,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0097,CLI-06,PRY-10,Consultoría,1904.14,0,0.3865,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0050,CLI-21,PRY-08,Software,9405.85,0,0.3832,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0146,CLI-01,PRY-01,Consultoría,6608.91,6608.91,0.3825,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0027,CLI-12,PRY-15,Software,7866.24,0,0.3793,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0114,CLI-19,PRY-16,Consultoría,7594.5,0,0.3772,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0244,CLI-18,PRY-20,Software,3128.25,0,0.3735,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0289,CLI-18,PRY-20,Software,3046.73,0,0.3719,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0091,CLI-12,PRY-15,Software,14189.37,0,0.3647,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0062,CLI-22,PRY-04,Consultoría,14291.68,0,0.3583,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0102,CLI-08,PRY-02,Software,14580.84,0,0.3581,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0016,CLI-04,PRY-18,Software,3123.18,0,0.3549,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0285,CLI-04,PRY-18,Software,2985.69,2985.69,0.3522,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0122,CLI-18,PRY-20,Software,9079.68,0,0.3519,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0105,CLI-05,PRY-14,Software,2227.35,0,0.3494,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0269,CLI-19,PRY-16,Consultoría,5871.63,0,0.3438,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0302,CLI-27,PRY-17,Software,5232.65,0,0.3398,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0279,CLI-01,PRY-01,Consultoría,4370.77,0,0.3391,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0254,CLI-01,PRY-01,Consultoría,4317.74,0,0.3381,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0044,CLI-12,PRY-15,Software,5569.01,0,0.335,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0209,CLI-01,PRY-01,Consultoría,4142.52,0,0.3348,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0306,CLI-28,PRY-13,Consultoría,13858.51,0,0.3336,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0140,CLI-01,PRY-01,Consultoría,3681.68,0,0.3263,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0101,CLI-12,PRY-15,Software,5085.06,0,0.326,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0143,CLI-21,PRY-08,Software,6213.03,6213.03,0.322,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0147,CLI-19,PRY-16,Consultoría,4609.22,0,0.3202,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0151,CLI-06,PRY-10,Consultoría,5374.19,0,0.3176,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0164,CLI-08,PRY-02,Software,5351.32,0,0.3174,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0282,CLI-19,PRY-16,Consultoría,4202.05,0,0.3128,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0019,CLI-08,PRY-02,Software,4474.36,0,0.3016,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0237,CLI-06,PRY-10,Consultoría,4417.98,0,0.3005,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0036,CLI-11,PRY-19,Consultoría,8265.32,0,0.2952,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0243,CLI-12,PRY-15,Software,3356.92,0,0.2949,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0316,CLI-11,PRY-19,Consultoría,8232.99,0,0.2946,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0201,CLI-01,PRY-01,Consultoría,1846.47,1846.47,0.2933,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0185,CLI-19,PRY-16,Consultoría,2980.7,0,0.2912,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0089,CLI-04,PRY-18,Software,6539.46,0,0.2881,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0294,CLI-28,PRY-13,Consultoría,11279.15,0,0.2872,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0159,CLI-21,PRY-08,Software,11280.71,0,0.2865,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0192,CLI-01,PRY-01,Consultoría,1355.2,0,0.2848,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0134,CLI-04,PRY-18,Software,13096.33,0,0.2794,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0018,CLI-04,PRY-18,Software,5901.29,0,0.2772,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0255,CLI-08,PRY-02,Software,9899.24,0,0.2734,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0259,CLI-19,PRY-16,Consultoría,1913.14,0,0.273,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0157,CLI-04,PRY-18,Software,5565.33,0,0.2716,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0148,CLI-08,PRY-02,Software,9787.66,9787.66,0.2715,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0104,CLI-04,PRY-18,Software,12299.18,0,0.2661,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0154,CLI-21,PRY-08,Software,9907.3,0,0.2635,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0233,CLI-28,PRY-13,Consultoría,9705.82,0,0.2609,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0180,CLI-08,PRY-02,Software,1941.96,0,0.2587,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0078,CLI-28,PRY-13,Consultoría,15966.38,0,0.2481,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0173,CLI-21,PRY-08,Software,8900.2,0,0.2474,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0009,CLI-11,PRY-19,Consultoría,5221.05,0,0.2448,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0258,CLI-19,PRY-16,Consultoría,7115.78,0,0.243,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0094,CLI-04,PRY-18,Software,10786.38,0,0.242,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0234,CLI-08,PRY-02,Software,7899.06,7899.06,0.2413,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0270,CLI-08,PRY-02,Software,7541.45,0,0.2358,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0014,CLI-08,PRY-02,Software,7297.2,0,0.2321,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0145,CLI-08,PRY-02,Software,7266.28,0,0.2317,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0290,CLI-22,PRY-04,Consultoría,13640.65,0,0.2259,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0271,CLI-12,PRY-15,Software,4439.61,0,0.2018,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0223,CLI-22,PRY-04,Consultoría,4685.39,0,0.1993,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0292,CLI-08,PRY-02,Software,4732.54,0,0.1959,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0304,CLI-08,PRY-02,Software,11723.3,0,0.1949,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0224,CLI-01,PRY-01,Consultoría,2269.39,0,0.1918,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0267,CLI-08,PRY-02,Software,4225.31,4225.31,0.1893,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0059,CLI-28,PRY-13,Consultoría,11324.86,0,0.1825,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0064,CLI-21,PRY-08,Software,4203.96,0,0.1813,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0246,CLI-04,PRY-18,Software,6149.55,0,0.1777,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0040,CLI-19,PRY-16,Consultoría,2285.54,0,0.1762,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0007,CLI-08,PRY-02,Software,3111.05,0,0.1753,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0297,CLI-08,PRY-02,Software,2969.82,0,0.1736,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0113,CLI-28,PRY-13,Consultoría,10306.87,0,0.1701,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0013,CLI-28,PRY-13,Consultoría,3053.85,0,0.1679,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0256,CLI-04,PRY-18,Software,5271.69,5271.69,0.1672,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0241,CLI-21,PRY-08,Software,9857.8,0,0.1643,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0273,CLI-28,PRY-13,Consultoría,2593.84,0,0.1625,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0088,CLI-04,PRY-18,Software,4636.55,0,0.1599,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0195,CLI-21,PRY-08,Software,1933.88,0,0.1546,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0193,CLI-08,PRY-02,Software,1201.41,0,0.1533,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0099,CLI-08,PRY-02,Software,1026.06,0,0.1514,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0042,CLI-08,PRY-02,Software,7979.72,0,0.1502,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0183,CLI-28,PRY-13,Consultoría,8263.6,0,0.1472,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0295,CLI-04,PRY-18,Software,3171.1,0,0.144,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0021,CLI-28,PRY-13,Consultoría,7544.41,0,0.1397,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0095,CLI-04,PRY-18,Software,2676.81,2676.81,0.139,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0277,CLI-04,PRY-18,Software,9665.98,9665.98,0.1382,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0130,CLI-13,PRY-11,Software,11578.89,0,0.1366,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0215,CLI-11,PRY-19,Consultoría,3677.77,0,0.1358,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0213,CLI-04,PRY-18,Software,2245.41,0,0.1347,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0008,CLI-28,PRY-13,Consultoría,6883.45,0,0.1332,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0066,CLI-14,PRY-07,Consultoría,4902.28,0,0.1314,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0133,CLI-04,PRY-18,Software,1484.63,0,0.1274,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0264,CLI-28,PRY-13,Consultoría,5699.85,5699.85,0.1221,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0203,CLI-28,PRY-13,Consultoría,5561.58,0,0.1209,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0165,CLI-21,PRY-08,Software,5456.42,0,0.1195,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0314,CLI-11,PRY-19,Consultoría,1912.03,0,0.1193,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0211,CLI-14,PRY-07,Consultoría,3590.89,0,0.1193,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0174,CLI-14,PRY-07,Consultoría,3419.82,0,0.1178,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0047,CLI-28,PRY-13,Consultoría,5172.35,5172.35,0.1174,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0015,CLI-22,PRY-04,Consultoría,3949.54,3949.54,0.1144,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0093,CLI-22,PRY-04,Consultoría,3810.89,0,0.1132,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0235,CLI-11,PRY-19,Consultoría,7863.02,0,0.1098,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0303,CLI-22,PRY-04,Consultoría,3303.99,0,0.109,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0123,CLI-22,PRY-04,Consultoría,10229.1,10229.1,0.1078,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0272,CLI-11,PRY-19,Consultoría,7444.67,0,0.1064,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0251,CLI-28,PRY-13,Consultoría,3554.99,0,0.1041,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0278,CLI-04,PRY-18,Software,5644.54,0,0.1026,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0189,CLI-13,PRY-11,Software,13863.76,0,0.0957,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0079,CLI-13,PRY-11,Software,6603.6,0,0.0943,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0031,CLI-22,PRY-04,Consultoría,8421.03,0,0.0941,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0313,CLI-14,PRY-07,Consultoría,6480.46,0,0.0871,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0298,CLI-13,PRY-11,Software,12624.9,0,0.087,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0248,CLI-28,PRY-13,Consultoría,1137.87,0,0.0866,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0053,CLI-11,PRY-19,Consultoría,4181.05,0,0.083,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0275,CLI-11,PRY-19,Consultoría,3278.69,0,0.0774,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0247,CLI-11,PRY-19,Consultoría,3244.68,0,0.0772,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0182,CLI-22,PRY-04,Consultoría,5831.85,5831.85,0.0771,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0229,CLI-22,PRY-04,Consultoría,5722.77,0,0.0764,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0129,CLI-11,PRY-19,Consultoría,2986.52,0,0.0757,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0287,CLI-28,PRY-13,Consultoría,6412.98,0,0.0754,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0232,CLI-11,PRY-19,Consultoría,2904.61,0,0.0752,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0186,CLI-14,PRY-07,Consultoría,4510.69,0,0.0748,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0067,CLI-11,PRY-19,Consultoría,2627.45,0,0.0736,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0142,CLI-22,PRY-04,Consultoría,5220.58,0,0.0735,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0121,CLI-22,PRY-04,Consultoría,5088.21,0,0.0727,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0253,CLI-14,PRY-07,Consultoría,10476.71,0,0.0686,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0111,CLI-22,PRY-04,Consultoría,4263.86,0,0.0682,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0108,CLI-22,PRY-04,Consultoría,3762.62,0,0.0656,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0135,CLI-13,PRY-11,Software,8826.22,0,0.0648,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0057,CLI-11,PRY-19,Consultoría,7486.19,0,0.0619,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0043,CLI-22,PRY-04,Consultoría,2988.54,0,0.0617,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0106,CLI-28,PRY-13,Consultoría,3502.64,0,0.06,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0068,CLI-14,PRY-07,Consultoría,1603.99,0,0.0595,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0317,CLI-13,PRY-11,Software,7603.63,0,0.0588,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0311,CLI-22,PRY-04,Consultoría,9189.31,0,0.0576,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0161,CLI-13,PRY-11,Software,6887.91,0,0.0556,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0200,CLI-14,PRY-07,Consultoría,7603.67,0,0.0547,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0033,CLI-13,PRY-11,Software,6371.88,0,0.0533,Bajo,0,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0049,CLI-11,PRY-19,Consultoría,5315.35,0,0.0521,Bajo,1,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0194,CLI-11,PRY-19,Consultoría,4884.51,0,0.0503,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0137,CLI-28,PRY-13,Consultoría,1245.06,0,0.0501,Bajo,1,prueba,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0206,CLI-14,PRY-07,Consultoría,4544.83,0,0.0428,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0265,CLI-14,PRY-07,Consultoría,4152.89,0,0.0415,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0144,CLI-14,PRY-07,Consultoría,4050.53,0,0.0411,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0141,CLI-13,PRY-11,Software,2587.74,0,0.0394,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0086,CLI-13,PRY-11,Software,2306.81,0,0.0385,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0208,CLI-14,PRY-07,Consultoría,3117,0,0.0381,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0166,CLI-14,PRY-07,Consultoría,2825.36,2825.36,0.0373,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0069,CLI-13,PRY-11,Software,1544.99,0,0.0362,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.
+F-DEMO-0169,CLI-14,PRY-07,Consultoría,2097.26,0,0.0351,Bajo,0,entrenamiento,Mantener el ciclo ordinario de cobranza y actualizar el historial.

@@ -1,0 +1,21 @@
+cliente_key,cliente_id,antiguedad_meses,historial_mora_pct,segmento_historial
+CLI-15,CLI-15,61,62.4,Historial alto
+CLI-18,CLI-18,36,43.9,Historial medio
+CLI-19,CLI-19,10,35.1,Historial medio
+CLI-22,CLI-22,62,26.7,Historial bajo
+CLI-04,CLI-04,68,36.6,Historial medio
+CLI-07,CLI-07,39,61.1,Historial alto
+CLI-27,CLI-27,71,61,Historial alto
+CLI-14,CLI-14,44,12.2,Historial bajo
+CLI-08,CLI-08,65,39.1,Historial medio
+CLI-13,CLI-13,53,10.4,Historial bajo
+CLI-29,CLI-29,7,56.5,Historial alto
+CLI-06,CLI-06,29,50,Historial alto
+CLI-05,CLI-05,45,55.8,Historial alto
+CLI-11,CLI-11,52,26.3,Historial bajo
+CLI-28,CLI-28,51,30.5,Historial medio
+CLI-20,CLI-20,34,77.2,Historial alto
+CLI-01,CLI-01,63,56.4,Historial alto
+CLI-21,CLI-21,73,41.3,Historial medio
+CLI-12,CLI-12,27,34.9,Historial medio
+CLI-30,CLI-30,23,74.7,Historial alto

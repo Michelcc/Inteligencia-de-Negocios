@@ -1,0 +1,516 @@
+{
+  "generado_en": "2026-12-04T16:51:33.030Z",
+  "fuente": "EFHEC_Datos.xlsx",
+  "nota": "Conjunto demostrativo de 320 comprobantes. Las cifras no son estados financieros auditados de EDHEC.",
+  "calidad": {
+    "filas": 320,
+    "columnas": 18,
+    "nulos": 0,
+    "duplicados_comprobante": 0,
+    "importes_no_positivos": 0,
+    "clientes": 20,
+    "proyectos": 20,
+    "servicios": [
+      "Consultoría",
+      "Software"
+    ],
+    "emision_min": "2025-01-01",
+    "emision_max": "2025-12-31",
+    "mora_inconsistente": 0,
+    "saldo_inconsistente": 0
+  },
+  "kpis": {
+    "comprobantes": 320,
+    "facturacion": 2179747.6,
+    "cobros": 1843317.03,
+    "saldo": 336430.57,
+    "saldo_pct": 15.43,
+    "tasa_cobro": 84.57,
+    "mora_n": 139,
+    "mora_pct": 43.44,
+    "dias_pago_promedio": 53.1,
+    "dias_pago_mediana": 47,
+    "dias_retraso_promedio": 18.2,
+    "dso": 54.3,
+    "pearson_importe_retraso": 0.11,
+    "costo_capital_anual_supuesto": 0.18,
+    "costo_estimado_atraso": 22732.82,
+    "costo_estimado_mora_mayor_15": 20392.51,
+    "servicios": [
+      {
+        "servicio": "Consultoría",
+        "documentos": 121,
+        "facturacion": 655988.32,
+        "participacion_facturacion": 30.1,
+        "mora_n": 33,
+        "mora_pct": 27.3,
+        "saldo": 114934.95
+      },
+      {
+        "servicio": "Software",
+        "documentos": 199,
+        "facturacion": 1523759.28,
+        "participacion_facturacion": 69.9,
+        "mora_n": 106,
+        "mora_pct": 53.3,
+        "saldo": 221495.62
+      }
+    ],
+    "mensual": [
+      {
+        "mes": "2025-01",
+        "facturacion": 183199.41,
+        "cobros": 0
+      },
+      {
+        "mes": "2025-02",
+        "facturacion": 87653.57,
+        "cobros": 60133.83
+      },
+      {
+        "mes": "2025-03",
+        "facturacion": 205207.14,
+        "cobros": 135826.91
+      },
+      {
+        "mes": "2025-04",
+        "facturacion": 154196.37,
+        "cobros": 144634.08
+      },
+      {
+        "mes": "2025-05",
+        "facturacion": 166236.53,
+        "cobros": 164459.84
+      },
+      {
+        "mes": "2025-06",
+        "facturacion": 238729.84,
+        "cobros": 168032.31
+      },
+      {
+        "mes": "2025-07",
+        "facturacion": 193695.62,
+        "cobros": 229300.26
+      },
+      {
+        "mes": "2025-08",
+        "facturacion": 211314.71,
+        "cobros": 220570.75
+      },
+      {
+        "mes": "2025-09",
+        "facturacion": 156151,
+        "cobros": 189257.93
+      },
+      {
+        "mes": "2025-10",
+        "facturacion": 197187.95,
+        "cobros": 126490.32
+      },
+      {
+        "mes": "2025-11",
+        "facturacion": 197275.03,
+        "cobros": 203142.05
+      },
+      {
+        "mes": "2025-12",
+        "facturacion": 188900.43,
+        "cobros": 201468.75
+      }
+    ],
+    "top_proyectos_saldo": [
+      {
+        "proyecto_id": "PRY-16",
+        "cliente_id": "CLI-19",
+        "tipo_servicio": "Consultoría",
+        "saldo": 55669.09,
+        "facturacion": 135103.03,
+        "mora": 10,
+        "n": 22,
+        "mora_pct": 45.5
+      },
+      {
+        "proyecto_id": "PRY-02",
+        "cliente_id": "CLI-08",
+        "tipo_servicio": "Software",
+        "saldo": 44747.72,
+        "facturacion": 152256.25,
+        "mora": 6,
+        "n": 23,
+        "mora_pct": 26.1
+      },
+      {
+        "proyecto_id": "PRY-14",
+        "cliente_id": "CLI-05",
+        "tipo_servicio": "Software",
+        "saldo": 34308.86,
+        "facturacion": 178558.77,
+        "mora": 13,
+        "n": 18,
+        "mora_pct": 72.2
+      },
+      {
+        "proyecto_id": "PRY-20",
+        "cliente_id": "CLI-18",
+        "tipo_servicio": "Software",
+        "saldo": 33396.84,
+        "facturacion": 132645.56,
+        "mora": 10,
+        "n": 16,
+        "mora_pct": 62.5
+      },
+      {
+        "proyecto_id": "PRY-12",
+        "cliente_id": "CLI-20",
+        "tipo_servicio": "Software",
+        "saldo": 29126.61,
+        "facturacion": 129137.52,
+        "mora": 16,
+        "n": 17,
+        "mora_pct": 94.1
+      },
+      {
+        "proyecto_id": "PRY-05",
+        "cliente_id": "CLI-30",
+        "tipo_servicio": "Software",
+        "saldo": 23677.3,
+        "facturacion": 130396.47,
+        "mora": 16,
+        "n": 17,
+        "mora_pct": 94.1
+      },
+      {
+        "proyecto_id": "PRY-18",
+        "cliente_id": "CLI-04",
+        "tipo_servicio": "Software",
+        "saldo": 20600.17,
+        "facturacion": 150081.78,
+        "mora": 4,
+        "n": 21,
+        "mora_pct": 19
+      },
+      {
+        "proyecto_id": "PRY-04",
+        "cliente_id": "CLI-22",
+        "tipo_servicio": "Consultoría",
+        "saldo": 20010.49,
+        "facturacion": 104400.01,
+        "mora": 3,
+        "n": 16,
+        "mora_pct": 18.8
+      }
+    ]
+  },
+  "modelo": {
+    "algoritmo": "Regresión logística binaria con regularización L2",
+    "C": 1,
+    "solver": "Newton-Raphson",
+    "umbral_decision": 0.5,
+    "semilla_particion": 42,
+    "test_size": 0.25,
+    "n_train": 240,
+    "n_test": 80,
+    "prevalencia_train": 0.4333,
+    "prevalencia_test": 0.4375,
+    "features": [
+      "Importe de factura (S/)",
+      "Plazo pactado (días)",
+      "Antigüedad del cliente (meses)",
+      "Historial de mora (%)",
+      "Tipo de servicio (Software=1, Consultoría=0)"
+    ],
+    "target": "Mora mayor a 15 días",
+    "escalado": "StandardScaler ajustado solo con entrenamiento (media y desviación poblacional)",
+    "medias": [
+      6709.917542,
+      34.75,
+      46.420833,
+      44.90125
+    ],
+    "desviaciones": [
+      4129.206818,
+      12.168094,
+      18.978112,
+      17.467872
+    ],
+    "coeficientes": [
+      {
+        "variable": "intercepto",
+        "coeficiente": -0.6349,
+        "odds_ratio": 0.53
+      },
+      {
+        "variable": "importe_z",
+        "coeficiente": 0.3473,
+        "odds_ratio": 1.4153
+      },
+      {
+        "variable": "plazo_z",
+        "coeficiente": 0.4821,
+        "odds_ratio": 1.6195
+      },
+      {
+        "variable": "antiguedad_z",
+        "coeficiente": -0.4664,
+        "odds_ratio": 0.6273
+      },
+      {
+        "variable": "historial_mora_z",
+        "coeficiente": 1.1547,
+        "odds_ratio": 3.173
+      },
+      {
+        "variable": "servicio_software",
+        "coeficiente": 0.4173,
+        "odds_ratio": 1.5179
+      }
+    ],
+    "holdout": {
+      "accuracy": 0.775,
+      "precision": 0.7931,
+      "recall": 0.6571,
+      "f1": 0.7188,
+      "specificity": 0.8667,
+      "auc": 0.8248,
+      "matriz": {
+        "tn": 39,
+        "fp": 6,
+        "fn": 12,
+        "tp": 23
+      }
+    },
+    "mejor_f1_en_prueba": {
+      "umbral": 0.55,
+      "f1": 0.7419,
+      "precision": 0.8519,
+      "recall": 0.6571,
+      "matriz": {
+        "tn": 41,
+        "fp": 4,
+        "fn": 12,
+        "tp": 23
+      }
+    },
+    "validacion_cruzada_5": {
+      "accuracy": 0.7406,
+      "precision": 0.7253,
+      "recall": 0.655,
+      "f1": 0.6847,
+      "auc": 0.8247
+    },
+    "alternativas": {
+      "clase_mayoritaria": {
+        "regla": "clase mayoritaria = 0",
+        "accuracy": 0.5625,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "auc": 0.5
+      },
+      "regla_historial": {
+        "regla": "historial_mora_pct >= 40",
+        "accuracy": 0.7875,
+        "precision": 0.725,
+        "recall": 0.8286,
+        "f1": 0.7733,
+        "auc": 0.7921
+      },
+      "naive_bayes": {
+        "accuracy": 0.7125,
+        "precision": 0.6765,
+        "recall": 0.6571,
+        "f1": 0.6667,
+        "auc": 0.8063,
+        "matriz": {
+          "tn": 34,
+          "fp": 11,
+          "fn": 12,
+          "tp": 23
+        }
+      }
+    },
+    "bandas": [
+      {
+        "nivel": "Bajo",
+        "documentos": 155,
+        "monto": 918605.23,
+        "saldo": 90888.66,
+        "mora_observada_pct": 18.7,
+        "prueba_n": 40,
+        "prueba_mora_pct": 20,
+        "accion": "Mantener el ciclo ordinario de cobranza y actualizar el historial."
+      },
+      {
+        "nivel": "Medio",
+        "documentos": 95,
+        "monto": 637051.37,
+        "saldo": 145446.78,
+        "mora_observada_pct": 53.7,
+        "prueba_n": 20,
+        "prueba_mora_pct": 50,
+        "accion": "Programar recordatorio preventivo antes del vencimiento y revisar el compromiso de pago."
+      },
+      {
+        "nivel": "Alto",
+        "documentos": 70,
+        "monto": 624091,
+        "saldo": 100095.13,
+        "mora_observada_pct": 84.3,
+        "prueba_n": 20,
+        "prueba_mora_pct": 85,
+        "accion": "Confirmar recepción, verificar vencimiento y asignar seguimiento en las primeras 48 horas."
+      }
+    ],
+    "curva_umbrales": [
+      {
+        "umbral": 0.2,
+        "precision": 0.532,
+        "recall": 0.943,
+        "f1": 0.68
+      },
+      {
+        "umbral": 0.25,
+        "precision": 0.561,
+        "recall": 0.914,
+        "f1": 0.696
+      },
+      {
+        "umbral": 0.3,
+        "precision": 0.583,
+        "recall": 0.8,
+        "f1": 0.675
+      },
+      {
+        "umbral": 0.35,
+        "precision": 0.636,
+        "recall": 0.8,
+        "f1": 0.709
+      },
+      {
+        "umbral": 0.4,
+        "precision": 0.675,
+        "recall": 0.771,
+        "f1": 0.72
+      },
+      {
+        "umbral": 0.45,
+        "precision": 0.676,
+        "recall": 0.714,
+        "f1": 0.694
+      },
+      {
+        "umbral": 0.5,
+        "precision": 0.793,
+        "recall": 0.657,
+        "f1": 0.719
+      },
+      {
+        "umbral": 0.55,
+        "precision": 0.852,
+        "recall": 0.657,
+        "f1": 0.742
+      },
+      {
+        "umbral": 0.6,
+        "precision": 0.833,
+        "recall": 0.571,
+        "f1": 0.678
+      },
+      {
+        "umbral": 0.65,
+        "precision": 0.826,
+        "recall": 0.543,
+        "f1": 0.655
+      },
+      {
+        "umbral": 0.7,
+        "precision": 0.85,
+        "recall": 0.486,
+        "f1": 0.618
+      },
+      {
+        "umbral": 0.75,
+        "precision": 0.875,
+        "recall": 0.4,
+        "f1": 0.549
+      }
+    ]
+  },
+  "histograma_dias_pago": [
+    {
+      "desde": 0,
+      "hasta": 10,
+      "n": 5
+    },
+    {
+      "desde": 10,
+      "hasta": 20,
+      "n": 13
+    },
+    {
+      "desde": 20,
+      "hasta": 30,
+      "n": 49
+    },
+    {
+      "desde": 30,
+      "hasta": 40,
+      "n": 54
+    },
+    {
+      "desde": 40,
+      "hasta": 50,
+      "n": 50
+    },
+    {
+      "desde": 50,
+      "hasta": 60,
+      "n": 31
+    },
+    {
+      "desde": 60,
+      "hasta": 70,
+      "n": 28
+    },
+    {
+      "desde": 70,
+      "hasta": 80,
+      "n": 27
+    },
+    {
+      "desde": 80,
+      "hasta": 90,
+      "n": 21
+    },
+    {
+      "desde": 90,
+      "hasta": 100,
+      "n": 29
+    },
+    {
+      "desde": 100,
+      "hasta": 110,
+      "n": 10
+    },
+    {
+      "desde": 110,
+      "hasta": 120,
+      "n": 1
+    },
+    {
+      "desde": 120,
+      "hasta": 130,
+      "n": 2
+    },
+    {
+      "desde": 130,
+      "hasta": 140,
+      "n": 0
+    },
+    {
+      "desde": 140,
+      "hasta": 150,
+      "n": 0
+    }
+  ]
+}
